@@ -1,6 +1,6 @@
 # Algorithmes et modèles de programmation
 
-## Examen final — Simplification d'un chemin
+## Examen Mi-session — Simplification d'un chemin
 
 **Auteur :** Jeremy-James Noivo
 
